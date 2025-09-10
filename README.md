@@ -13,11 +13,12 @@ list of my current interests :
 2. second
 
 > die welt ist alles was der Fall ist
-  ''' javascript
-> let var = 0;
+
+```javascript
+let var = 0;
 
 
 function yo () {
   console.log("HELLO!");
   }
-  '''
+```
